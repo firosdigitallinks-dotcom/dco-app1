@@ -531,7 +531,7 @@ export const locationPages: LocationPageData[] = [
     "num": 17,
     "name": "Sur",
     "slug": "sur",
-    "metaDescription": "Stainless steel ties, polish and heavy-duty buckets for Sur port, industry and hotels. Diamond Capital Oasis. Request a quote.",
+    "metaDescription": "Stainless steel ties, polish & heavy-duty buckets for Sur port, industry and hotels. Diamond Capital Oasis. Request a quote.",
     "h1": "Cleaning Equipment Suppliers in Sur, Oman",
     "subhead": "Supplies built for salt air and heavy use in a port and industrial city.",
     "sectionTitle": "Reliable Cleaning Supplies for Sur's Coastal Industries",

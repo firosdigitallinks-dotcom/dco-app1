@@ -83,7 +83,7 @@ export const locationPages: LocationPageData[] = [
     "num": 3,
     "name": "Misfa",
     "slug": "misfa",
-    "metaDescription": "Cleaning supplies for Misfa shops, schools and apartment blocks. Diamond Capital Oasis supplies bags, soap and tissue. Get a quote.",
+    "metaDescription": "Cleaning supplies for Misfa shops, schools and apartment blocks. Diamond Capital Oasis supplies bags, soap, tissue. Get a quote.",
     "h1": "Cleaning Equipment Suppliers in Misfa, Oman",
     "subhead": "Daily essentials for neighbourhood shops, schools and apartment blocks.",
     "sectionTitle": "Everyday Cleaning Supplies for Businesses in Misfa",

@@ -188,35 +188,37 @@ const howWeWork = [
 
 const locations = [
   {
-    region: "Muscat",
+    region: "Dakhiliyah",
     items: [
-      { name: "Ruwi", slug: "ruwi" },
-      { name: "Ghala", slug: "ghala" },
-      { name: "Misfa", slug: "misfa" },
-      { name: "Al Amarat", slug: "al-amarat" },
-      { name: "Mabela", slug: "mabela" },
-      { name: "Seeb", slug: "seeb" },
+      { name: "Fanja", slug: "fanja" },
+      { name: "Bidbid", slug: "bidbid" },
+      { name: "Izki", slug: "izki" },
     ],
   },
   {
-    region: "Al Batinah",
+    region: "Sharqiyah",
     items: [
-      { name: "Barka", slug: "barka" },
-      { name: "Musannah", slug: "musannah" },
-      { name: "Rustaq", slug: "rustaq" },
-      { name: "Saham", slug: "saham" },
-      { name: "Sohar", slug: "sohar" },
+      { name: "Bidiyah", slug: "bidiyah" },
+      { name: "Sinaw", slug: "sinaw" },
+      { name: "Al Kamil", slug: "al-kamil" },
+      { name: "Al Ashkhara", slug: "al-ashkhara" },
+      { name: "Jalan Bani Bu Ali", slug: "jalan-bani-bu-ali" },
     ],
   },
   {
-    region: "Interior and North",
+    region: "Coast and South",
     items: [
-      { name: "Ibri", slug: "ibri" },
-      { name: "Musandam", slug: "musandam" },
-      { name: "Nizwa", slug: "nizwa" },
-      { name: "Samail", slug: "samail" },
-      { name: "Ibra", slug: "ibra" },
-      { name: "Sur", slug: "sur" },
+      { name: "Quriyat", slug: "quriyat" },
+      { name: "Duqm", slug: "duqm" },
+      { name: "Salalah", slug: "salalah" },
+    ],
+  },
+  {
+    region: "Border and North",
+    items: [
+      { name: "Buraimi", slug: "buraimi" },
+      { name: "Liwa", slug: "liwa" },
+      { name: "Shinas", slug: "shinas" },
     ],
   },
 ];
@@ -225,7 +227,7 @@ const faqs = [
   {
     question: "1. Which areas in Oman does Diamond Capital Oasis serve?",
     answer:
-      "We serve 17 locations across Oman, including Muscat, Al Batinah, Dakhiliyah and Sharqiyah. Contact our team to enquire about supplies in your area.",
+      "We serve 14 locations across Oman, including Dakhiliyah, Sharqiyah, Dhofar, Al Wusta and Al Buraimi. Contact our team to enquire about supplies in your area.",
   },
   {
     question: "2. Do you supply cleaning products in bulk?",
@@ -591,7 +593,7 @@ export default async function Home() {
               <h2>Cleaning Equipment Suppliers Across Oman</h2>
               <p>
                 Diamond Capital Oasis supplies cleaning equipment, chemicals and
-                housekeeping products across 17 locations in Oman. Explore our
+                housekeeping products across 14 locations in Oman. Explore our
                 location pages to find relevant products and enquire about
                 supplies in your area.
               </p>

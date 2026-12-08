@@ -1,5 +1,5 @@
 import { databaseTimestamp, getDb } from "../../../db";
-import { ensureSeedData } from "../../../db/site";
+import { ensureSeedData, getSiteData } from "../../../db/site";
 import { inquiries } from "../../../db/schema";
 import { addFallbackInquiry } from "../../../lib/fallback-store";
 import { sendEnquiryEmails } from "../../../lib/enquiry-email";
@@ -91,6 +91,7 @@ export async function POST(request: Request) {
     }
 
     try {
+      const siteData = await getSiteData();
       await sendEnquiryEmails({
         name,
         company,
@@ -101,6 +102,7 @@ export async function POST(request: Request) {
         productName,
         sku,
         pageUrl,
+        recipientEmail: siteData.setting.email || "info@hygienelinkstrading.com",
       });
     } catch (mailErr) {
       console.warn("Enquiry email notification skipped/failed:", mailErr);

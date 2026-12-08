@@ -62,7 +62,7 @@ export default async function CategoryPage({
   const categoryNames = new Map(
     data.categories.map((category) => [category.id, category.name]),
   );
-  const whatsapp = data.setting.whatsapp ?? "971505689879";
+  const whatsapp = data.setting.whatsapp ?? "96893837340";
   const categoryUrl = absoluteUrl(
     data.setting,
     categoryPath(data.category.slug),

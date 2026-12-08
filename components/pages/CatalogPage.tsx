@@ -41,7 +41,7 @@ export default async function CatalogPage({
   );
   const topCategories = data.categories.filter((category) => !category.parentId);
   const showCategoryOverview = !params.q && !params.category;
-  const whatsapp = data.setting.whatsapp ?? "971505689879";
+  const whatsapp = data.setting.whatsapp ?? "96893837340";
   const title = data.activeCategory?.name ?? "The complete product catalog";
   return (
     <>

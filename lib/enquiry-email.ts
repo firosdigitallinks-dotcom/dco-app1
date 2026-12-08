@@ -12,6 +12,7 @@ export type EnquiryEmailData = {
   productName: string;
   sku: string;
   pageUrl: string;
+  recipientEmail?: string;
 };
 
 function escapeHtml(value: string) {
@@ -68,8 +69,14 @@ function mailTransport() {
 }
 
 export async function sendEnquiryEmails(data: EnquiryEmailData) {
+  const configuredEnvRecipient = process.env.ENQUIRY_TO_EMAIL?.trim();
   const recipient =
-    process.env.ENQUIRY_TO_EMAIL?.trim() || "enquiries@hygienelinks.com";
+    data.recipientEmail?.trim() ||
+    (configuredEnvRecipient && configuredEnvRecipient !== "info@diamondcapitaloasis.com"
+      ? configuredEnvRecipient
+      : "") ||
+    "info@hygienelinkstrading.com" ||
+    "enquiries@hygienelinks.com";
   const fromEmail =
     process.env.ENQUIRY_FROM_EMAIL?.trim() ||
     process.env.SMTP_USER?.trim() ||

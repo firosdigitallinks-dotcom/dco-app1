@@ -8,11 +8,11 @@ export const metadata: Metadata = {
 };
 
 const settings = {
-  phone: "+971 50 568 9879",
-  email: "info@hygienelinks.com",
-  whatsapp: "971505689879",
-  markets: "UAE · OMAN · QATAR",
-  address: "Dubai Investment Park 1, Dubai, UAE",
+  phone: "+968 93837340",
+  email: "info@hygienelinkstrading.com",
+  whatsapp: "96893837340",
+  markets: "OMAN · UAE · QATAR",
+  address: "Barka, Sultanate of Oman / Dubai Investment Park 1, Dubai, UAE",
 };
 
 export default function NotFound() {

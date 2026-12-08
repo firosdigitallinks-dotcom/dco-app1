@@ -19,7 +19,7 @@ export function SiteFooter({
 }: {
   settings: Record<string, string>;
 }) {
-  const email = settings.email ?? "info@diamondcapitaloasis.com";
+  const email = settings.email ?? "info@hygienelinkstrading.com";
   const socialProfiles = [
     {
       name: "Facebook",
@@ -75,7 +75,7 @@ export function SiteFooter({
               ))}
               <a
                 className="footer-socials__whatsapp"
-                href={whatsappLink(settings.whatsapp ?? "971505689879")}
+                href={whatsappLink(settings.whatsapp ?? "96893837340")}
                 aria-label="WhatsApp"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -109,14 +109,14 @@ export function SiteFooter({
             <h2>Get in touch</h2>
             <a
               className="footer-contact-link"
-              href={`tel:${(settings.phone ?? "").replace(/\s/g, "")}`}
+              href={`tel:${(settings.phone ?? "+968 93837340").replace(/\s/g, "")}`}
             >
               <span className="footer-contact-link__icon" aria-hidden="true">
                 ☎
               </span>
               <span>
                 <small>Phone</small>
-                <strong>{settings.phone ?? "+971 50 568 9879"}</strong>
+                <strong>{settings.phone ?? "+968 93837340"}</strong>
               </span>
             </a>
             <a className="footer-contact-link" href={`mailto:${email}`}>

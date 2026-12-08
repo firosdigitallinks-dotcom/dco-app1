@@ -171,11 +171,11 @@ export default async function RootLayout({
         />
         {children}
         <FloatingContactButtons
-          phone={data.setting.phone || "+971 50 568 9879"}
-          whatsapp={data.setting.whatsapp || "971505689879"}
+          phone={data.setting.phone || "+968 93837340"}
+          whatsapp={data.setting.whatsapp || "96893837340"}
         />
         <EnquiryCart
-          whatsapp={data.setting.whatsapp || "971505689879"}
+          whatsapp={data.setting.whatsapp || "96893837340"}
         />
         <EnquiryDialog />
       </body>

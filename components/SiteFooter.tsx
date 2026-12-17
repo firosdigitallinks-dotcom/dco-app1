@@ -70,7 +70,7 @@ export function SiteFooter({
                   rel="noopener noreferrer"
                   title={profile.name}
                 >
-                  <img src={profile.icon} alt={`${profile.name} - HL`} width="38" height="38" />
+                  <img src={profile.icon} alt={profile.name} width="38" height="38" />
                 </a>
               ))}
               <a
